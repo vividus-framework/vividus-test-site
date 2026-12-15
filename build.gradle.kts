@@ -8,7 +8,7 @@ plugins {
     id("com.diffplug.spotless") version "8.12.0"
     id("com.bmuschko.docker-spring-boot-application") version "10.0.0"
 
-    val kotlinVersion = "2.4.21"
+    val kotlinVersion = "2.5.0"
     kotlin("jvm") version kotlinVersion
     kotlin("plugin.spring") version kotlinVersion
 }
